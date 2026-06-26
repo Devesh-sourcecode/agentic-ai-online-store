@@ -1,0 +1,36 @@
+[
+{
+"product_id":"P101",
+"name":"Nike Shoes",
+"price":5000,
+"category":"Shoes"
+},
+
+{
+"product_id":"P102",
+"name":"Adidas Shoes",
+"price":4500,
+"category":"Shoes"
+},
+
+{
+"product_id":"P103",
+"name":"Puma Shoes",
+"price":3500,
+"category":"Shoes"
+},
+
+{
+"product_id":"P104",
+"name":"HP Laptop",
+"price":65000,
+"category":"Laptop"
+},
+
+{
+"product_id":"P105",
+"name":"Boat Headphones",
+"price":2000,
+"category":"Headphones"
+}
+]
